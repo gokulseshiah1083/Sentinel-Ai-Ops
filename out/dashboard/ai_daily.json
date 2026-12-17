@@ -1,0 +1,226 @@
+{
+ "rows": [
+  {
+   "day": 1,
+   "cost_usd": 12959.0,
+   "tokens_m": 2113.7,
+   "halluc_llm_gateway": 0.02,
+   "halluc_agent_orchestrator": 0.024
+  },
+  {
+   "day": 2,
+   "cost_usd": 12987.0,
+   "tokens_m": 2119.4,
+   "halluc_llm_gateway": 0.019,
+   "halluc_agent_orchestrator": 0.0253
+  },
+  {
+   "day": 3,
+   "cost_usd": 12897.0,
+   "tokens_m": 2102.7,
+   "halluc_llm_gateway": 0.0192,
+   "halluc_agent_orchestrator": 0.025
+  },
+  {
+   "day": 4,
+   "cost_usd": 13051.0,
+   "tokens_m": 2130.4,
+   "halluc_llm_gateway": 0.0194,
+   "halluc_agent_orchestrator": 0.0237
+  },
+  {
+   "day": 5,
+   "cost_usd": 13009.0,
+   "tokens_m": 2116.8,
+   "halluc_llm_gateway": 0.0187,
+   "halluc_agent_orchestrator": 0.0252
+  },
+  {
+   "day": 6,
+   "cost_usd": 5856.0,
+   "tokens_m": 947.6,
+   "halluc_llm_gateway": 0.0185,
+   "halluc_agent_orchestrator": 0.0132
+  },
+  {
+   "day": 7,
+   "cost_usd": 6047.0,
+   "tokens_m": 983.4,
+   "halluc_llm_gateway": 0.0192,
+   "halluc_agent_orchestrator": 0.0145
+  },
+  {
+   "day": 8,
+   "cost_usd": 13152.0,
+   "tokens_m": 2134.5,
+   "halluc_llm_gateway": 0.0199,
+   "halluc_agent_orchestrator": 0.0226
+  },
+  {
+   "day": 9,
+   "cost_usd": 13022.0,
+   "tokens_m": 2120.3,
+   "halluc_llm_gateway": 0.0189,
+   "halluc_agent_orchestrator": 0.0234
+  },
+  {
+   "day": 10,
+   "cost_usd": 13198.0,
+   "tokens_m": 2164.9,
+   "halluc_llm_gateway": 0.0187,
+   "halluc_agent_orchestrator": 0.0233
+  },
+  {
+   "day": 11,
+   "cost_usd": 13226.0,
+   "tokens_m": 2142.0,
+   "halluc_llm_gateway": 0.0193,
+   "halluc_agent_orchestrator": 0.0232
+  },
+  {
+   "day": 12,
+   "cost_usd": 12944.0,
+   "tokens_m": 2102.2,
+   "halluc_llm_gateway": 0.0198,
+   "halluc_agent_orchestrator": 0.0252
+  },
+  {
+   "day": 13,
+   "cost_usd": 5868.0,
+   "tokens_m": 954.5,
+   "halluc_llm_gateway": 0.0174,
+   "halluc_agent_orchestrator": 0.0145
+  },
+  {
+   "day": 14,
+   "cost_usd": 5994.0,
+   "tokens_m": 983.1,
+   "halluc_llm_gateway": 0.018,
+   "halluc_agent_orchestrator": 0.0143
+  },
+  {
+   "day": 15,
+   "cost_usd": 13184.0,
+   "tokens_m": 2130.4,
+   "halluc_llm_gateway": 0.019,
+   "halluc_agent_orchestrator": 0.0238
+  },
+  {
+   "day": 16,
+   "cost_usd": 12996.0,
+   "tokens_m": 2146.1,
+   "halluc_llm_gateway": 0.0189,
+   "halluc_agent_orchestrator": 0.022
+  },
+  {
+   "day": 17,
+   "cost_usd": 19774.0,
+   "tokens_m": 3397.5,
+   "halluc_llm_gateway": 0.018,
+   "halluc_agent_orchestrator": 0.0222
+  },
+  {
+   "day": 18,
+   "cost_usd": 13156.0,
+   "tokens_m": 2142.3,
+   "halluc_llm_gateway": 0.019,
+   "halluc_agent_orchestrator": 0.0249
+  },
+  {
+   "day": 19,
+   "cost_usd": 12973.0,
+   "tokens_m": 2104.3,
+   "halluc_llm_gateway": 0.0187,
+   "halluc_agent_orchestrator": 0.0223
+  },
+  {
+   "day": 20,
+   "cost_usd": 5938.0,
+   "tokens_m": 966.2,
+   "halluc_llm_gateway": 0.0189,
+   "halluc_agent_orchestrator": 0.0171
+  },
+  {
+   "day": 21,
+   "cost_usd": 5869.0,
+   "tokens_m": 953.4,
+   "halluc_llm_gateway": 0.0172,
+   "halluc_agent_orchestrator": 0.0131
+  },
+  {
+   "day": 22,
+   "cost_usd": 13360.0,
+   "tokens_m": 2177.4,
+   "halluc_llm_gateway": 0.0192,
+   "halluc_agent_orchestrator": 0.0229
+  },
+  {
+   "day": 23,
+   "cost_usd": 12848.0,
+   "tokens_m": 2095.7,
+   "halluc_llm_gateway": 0.0192,
+   "halluc_agent_orchestrator": 0.0233
+  },
+  {
+   "day": 24,
+   "cost_usd": 12760.0,
+   "tokens_m": 2078.9,
+   "halluc_llm_gateway": 0.0191,
+   "halluc_agent_orchestrator": 0.0226
+  },
+  {
+   "day": 25,
+   "cost_usd": 13079.0,
+   "tokens_m": 2130.9,
+   "halluc_llm_gateway": 0.0177,
+   "halluc_agent_orchestrator": 0.0222
+  },
+  {
+   "day": 26,
+   "cost_usd": 12951.0,
+   "tokens_m": 2133.1,
+   "halluc_llm_gateway": 0.0185,
+   "halluc_agent_orchestrator": 0.0246
+  },
+  {
+   "day": 27,
+   "cost_usd": 5615.0,
+   "tokens_m": 918.5,
+   "halluc_llm_gateway": 0.0175,
+   "halluc_agent_orchestrator": 0.0172
+  },
+  {
+   "day": 28,
+   "cost_usd": 5826.0,
+   "tokens_m": 955.4,
+   "halluc_llm_gateway": 0.0483,
+   "halluc_agent_orchestrator": 0.0144
+  },
+  {
+   "day": 29,
+   "cost_usd": 13299.0,
+   "tokens_m": 2176.1,
+   "halluc_llm_gateway": 0.0191,
+   "halluc_agent_orchestrator": 0.0208
+  },
+  {
+   "day": 30,
+   "cost_usd": 12947.0,
+   "tokens_m": 2090.2,
+   "halluc_llm_gateway": 0.0188,
+   "halluc_agent_orchestrator": 0.0218
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_dashboard.py",
+   "value": "\"\"\"Turn out/report.json into the dataset files the dashboard reads ({rows, meta} JSON).\"\"\"\nimport json\nimport os\nimport sys\n\nSRC = os.path.abspath(__file__)\nout = sys.argv[1] if len(sys.argv) > 1 else \"out/dashboard\"\nos.makedirs(out, exist_ok=True)\nr = json.load(open(\"out/report.json\"))\ncode = open(SRC).read()\nmeta = [{\"label\": \"export_dashboard.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": \"out/report.json from `python -m sentinel` (synthetic telemetry, seed 42)\"}]\n\n\ndef save(name, rows):\n    json.dump({\"rows\": rows, \"meta\": meta}, open(f\"{out}/{name}.json\", \"w\"), indent=1)\n\n\nsave(\"slos\", [{\"service\": s[\"service\"], \"domain\": s[\"domain\"], \"owner\": s[\"owner\"],\n               \"slo_target\": s[\"slo_availability\"], \"availability\": s[\"availability\"],\n               \"budget_consumed\": s[\"error_budget_consumed\"],\n               \"latency_attainment\": s[\"latency_slo_attainment\"], \"status\": s[\"status\"]} for s in r[\"slos\"]])\n\nsave(\"incidents\", [{\"incident\": t[\"incident\"], \"service\": t[\"service\"], \"severity\": t[\"severity\"],\n                    \"symptom\": t[\"symptom\"], \"detected_by\": t[\"detected_by\"],\n                    \"ttd\": f'{t[\"ttd_h\"]}h' if t[\"ttd_h\"] is not None else \"daily batch\",\n                    \"runbook\": t[\"runbook\"], \"action\": t[\"proposed_action\"][\"name\"],\n                    \"risk\": t[\"proposed_action\"][\"risk\"], \"decision\": t[\"decision\"].replace(\"_\", \" \").title()}\n                   for t in r[\"triage\"]])\n\nd = r[\"detection\"]\nauto = sum(t[\"decision\"] == \"AUTO_EXECUTED\" for t in r[\"triage\"])\no = r[\"dora\"][\"org\"]\nsave(\"summary\", [{\"injected\": d[\"injected\"], \"detected\": d[\"detected\"], \"auto_remediated\": auto,\n                  \"held_for_approval\": len(r[\"triage\"]) - auto,\n                  \"ai_spend_usd\": r[\"ai_ops\"][\"total_cost_usd\"],\n                  \"deploys_per_day\": o[\"deploys_per_day\"], \"lead_time_h\": o[\"lead_time_h\"],\n                  \"change_failure_rate\": o[\"change_failure_rate\"], \"mttr_min\": o[\"mttr_min\"],\n                  \"slos_healthy\": sum(s[\"status\"] == \"HEALTHY\" for s in r[\"slos\"]),\n                  \"slos_total\": len(r[\"slos\"])}])\n\nsave(\"dora_daily\", [{\"day\": x[\"day\"] + 1, \"succeeded\": x[\"deployments\"] - x[\"failed\"], \"failed\": x[\"failed\"]}\n                    for x in r[\"dora\"][\"daily\"]])\n\nsave(\"ai_daily\", [{\"day\": x[\"day\"] + 1, \"cost_usd\": x[\"cost_usd\"], \"tokens_m\": x[\"tokens_m\"],\n                   \"halluc_llm_gateway\": x[\"halluc_llm-gateway\"],\n                   \"halluc_agent_orchestrator\": x[\"halluc_agent-orchestrator\"]} for x in r[\"ai_ops\"][\"daily\"]])\nprint(\"wrote\", sorted(os.listdir(out)))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "out/report.json from `python -m sentinel` (synthetic telemetry, seed 42)"
+  }
+ ]
+}

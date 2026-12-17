@@ -1,0 +1,88 @@
+{
+ "rows": [
+  {
+   "incident": "INC-1001",
+   "service": "llm-gateway",
+   "severity": "SEV2",
+   "symptom": "HTTP 429 rate limit from upstream model provider",
+   "detected_by": "availability SLO",
+   "ttd": "2h",
+   "runbook": "RB-AI-01",
+   "action": "failover_secondary_model",
+   "risk": "low",
+   "decision": "Auto Executed"
+  },
+  {
+   "incident": "INC-1002",
+   "service": "vector-db",
+   "severity": "SEV2",
+   "symptom": "p95 latency spike and timeouts on similarity search",
+   "detected_by": "latency SLO",
+   "ttd": "2h",
+   "runbook": "RB-AI-02",
+   "action": "route_reads_to_replica",
+   "risk": "low",
+   "decision": "Auto Executed"
+  },
+  {
+   "incident": "INC-1003",
+   "service": "ci-build-platform",
+   "severity": "SEV2",
+   "symptom": "Build queue backlog, pods Pending, runner pool exhausted",
+   "detected_by": "latency SLO",
+   "ttd": "2h",
+   "runbook": "RB-DEV-01",
+   "action": "scale_runner_pool",
+   "risk": "medium",
+   "decision": "Pending Human Approval"
+  },
+  {
+   "incident": "INC-1004",
+   "service": "agent-orchestrator",
+   "severity": "SEV2",
+   "symptom": "MCP tool calls failing with TLS handshake error",
+   "detected_by": "availability SLO",
+   "ttd": "1h",
+   "runbook": "RB-SEC-01",
+   "action": "rotate_certificate",
+   "risk": "high",
+   "decision": "Pending Human Approval"
+  },
+  {
+   "incident": "INC-1005",
+   "service": "llm-gateway",
+   "severity": "SEV2",
+   "symptom": "Groundedness eval failures up 3.5x after model version bump",
+   "detected_by": "AI-ops groundedness breach",
+   "ttd": "daily batch",
+   "runbook": "RB-AI-03",
+   "action": "rollback_model_alias",
+   "risk": "medium",
+   "decision": "Pending Human Approval"
+  },
+  {
+   "incident": "INC-1006",
+   "service": "agent-orchestrator",
+   "severity": "SEV2",
+   "symptom": "Token consumption and spend spike from agent recursion loop",
+   "detected_by": "AI-ops cost anomaly",
+   "ttd": "daily batch",
+   "runbook": "RB-AI-04",
+   "action": "enforce_session_token_cap",
+   "risk": "low",
+   "decision": "Auto Executed"
+  }
+ ],
+ "meta": [
+  {
+   "label": "export_dashboard.py",
+   "value": "\"\"\"Turn out/report.json into the dataset files the dashboard reads ({rows, meta} JSON).\"\"\"\nimport json\nimport os\nimport sys\n\nSRC = os.path.abspath(__file__)\nout = sys.argv[1] if len(sys.argv) > 1 else \"out/dashboard\"\nos.makedirs(out, exist_ok=True)\nr = json.load(open(\"out/report.json\"))\ncode = open(SRC).read()\nmeta = [{\"label\": \"export_dashboard.py\", \"value\": code, \"type\": \"code\", \"lang\": \"python\"},\n        {\"label\": \"Input\", \"value\": \"out/report.json from `python -m sentinel` (synthetic telemetry, seed 42)\"}]\n\n\ndef save(name, rows):\n    json.dump({\"rows\": rows, \"meta\": meta}, open(f\"{out}/{name}.json\", \"w\"), indent=1)\n\n\nsave(\"slos\", [{\"service\": s[\"service\"], \"domain\": s[\"domain\"], \"owner\": s[\"owner\"],\n               \"slo_target\": s[\"slo_availability\"], \"availability\": s[\"availability\"],\n               \"budget_consumed\": s[\"error_budget_consumed\"],\n               \"latency_attainment\": s[\"latency_slo_attainment\"], \"status\": s[\"status\"]} for s in r[\"slos\"]])\n\nsave(\"incidents\", [{\"incident\": t[\"incident\"], \"service\": t[\"service\"], \"severity\": t[\"severity\"],\n                    \"symptom\": t[\"symptom\"], \"detected_by\": t[\"detected_by\"],\n                    \"ttd\": f'{t[\"ttd_h\"]}h' if t[\"ttd_h\"] is not None else \"daily batch\",\n                    \"runbook\": t[\"runbook\"], \"action\": t[\"proposed_action\"][\"name\"],\n                    \"risk\": t[\"proposed_action\"][\"risk\"], \"decision\": t[\"decision\"].replace(\"_\", \" \").title()}\n                   for t in r[\"triage\"]])\n\nd = r[\"detection\"]\nauto = sum(t[\"decision\"] == \"AUTO_EXECUTED\" for t in r[\"triage\"])\no = r[\"dora\"][\"org\"]\nsave(\"summary\", [{\"injected\": d[\"injected\"], \"detected\": d[\"detected\"], \"auto_remediated\": auto,\n                  \"held_for_approval\": len(r[\"triage\"]) - auto,\n                  \"ai_spend_usd\": r[\"ai_ops\"][\"total_cost_usd\"],\n                  \"deploys_per_day\": o[\"deploys_per_day\"], \"lead_time_h\": o[\"lead_time_h\"],\n                  \"change_failure_rate\": o[\"change_failure_rate\"], \"mttr_min\": o[\"mttr_min\"],\n                  \"slos_healthy\": sum(s[\"status\"] == \"HEALTHY\" for s in r[\"slos\"]),\n                  \"slos_total\": len(r[\"slos\"])}])\n\nsave(\"dora_daily\", [{\"day\": x[\"day\"] + 1, \"succeeded\": x[\"deployments\"] - x[\"failed\"], \"failed\": x[\"failed\"]}\n                    for x in r[\"dora\"][\"daily\"]])\n\nsave(\"ai_daily\", [{\"day\": x[\"day\"] + 1, \"cost_usd\": x[\"cost_usd\"], \"tokens_m\": x[\"tokens_m\"],\n                   \"halluc_llm_gateway\": x[\"halluc_llm-gateway\"],\n                   \"halluc_agent_orchestrator\": x[\"halluc_agent-orchestrator\"]} for x in r[\"ai_ops\"][\"daily\"]])\nprint(\"wrote\", sorted(os.listdir(out)))\n",
+   "type": "code",
+   "lang": "python"
+  },
+  {
+   "label": "Input",
+   "value": "out/report.json from `python -m sentinel` (synthetic telemetry, seed 42)"
+  }
+ ]
+}

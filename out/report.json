@@ -1,0 +1,993 @@
+{
+  "slos": [
+    {
+      "service": "llm-gateway",
+      "domain": "AI",
+      "tier": 1,
+      "owner": "AI Platform Ops",
+      "slo_availability": 0.999,
+      "availability": 0.999544,
+      "error_budget_consumed": 0.456,
+      "error_budget_remaining": 0.544,
+      "latency_slo_attainment": 1.0,
+      "status": "HEALTHY",
+      "daily_availability": [
+        0.999584,
+        0.999606,
+        0.99963,
+        0.999602,
+        0.999611,
+        0.999607,
+        0.99628,
+        0.99958,
+        0.999615,
+        0.999601,
+        0.999577,
+        0.999601,
+        0.999623,
+        0.999659,
+        0.999598,
+        0.999586,
+        0.999609,
+        0.999585,
+        0.999631,
+        0.999614,
+        0.999616,
+        0.999627,
+        0.999578,
+        0.999616,
+        0.999621,
+        0.999614,
+        0.99957,
+        0.999566,
+        0.999613,
+        0.999574
+      ]
+    },
+    {
+      "service": "rag-retrieval",
+      "domain": "AI",
+      "tier": 1,
+      "owner": "AI Platform Ops",
+      "slo_availability": 0.999,
+      "availability": 0.999693,
+      "error_budget_consumed": 0.307,
+      "error_budget_remaining": 0.693,
+      "latency_slo_attainment": 1.0,
+      "status": "HEALTHY",
+      "daily_availability": [
+        0.999708,
+        0.999697,
+        0.999678,
+        0.999704,
+        0.999708,
+        0.999703,
+        0.999684,
+        0.999693,
+        0.9997,
+        0.999703,
+        0.99969,
+        0.999666,
+        0.999691,
+        0.999684,
+        0.999696,
+        0.999701,
+        0.999693,
+        0.999703,
+        0.999676,
+        0.999683,
+        0.999723,
+        0.999691,
+        0.9997,
+        0.999696,
+        0.999685,
+        0.999682,
+        0.999714,
+        0.999701,
+        0.999687,
+        0.999675
+      ]
+    },
+    {
+      "service": "agent-orchestrator",
+      "domain": "AI",
+      "tier": 2,
+      "owner": "Agentic Platform",
+      "slo_availability": 0.995,
+      "availability": 0.998133,
+      "error_budget_consumed": 0.373,
+      "error_budget_remaining": 0.627,
+      "latency_slo_attainment": 1.0,
+      "status": "HEALTHY",
+      "daily_availability": [
+        0.998523,
+        0.998553,
+        0.998538,
+        0.998475,
+        0.998517,
+        0.998417,
+        0.9985,
+        0.998467,
+        0.998428,
+        0.998597,
+        0.998652,
+        0.998581,
+        0.998575,
+        0.998414,
+        0.998449,
+        0.998535,
+        0.998457,
+        0.998391,
+        0.998388,
+        0.998407,
+        0.998594,
+        0.998491,
+        0.998569,
+        0.998502,
+        0.988848,
+        0.998511,
+        0.99848,
+        0.998443,
+        0.998542,
+        0.998428
+      ]
+    },
+    {
+      "service": "vector-db",
+      "domain": "AI",
+      "tier": 1,
+      "owner": "Data Platform",
+      "slo_availability": 0.9995,
+      "availability": 0.9999,
+      "error_budget_consumed": 0.201,
+      "error_budget_remaining": 0.799,
+      "latency_slo_attainment": 0.9931,
+      "status": "HEALTHY",
+      "daily_availability": [
+        0.999901,
+        0.999899,
+        0.999896,
+        0.999904,
+        0.999901,
+        0.999904,
+        0.999891,
+        0.999892,
+        0.999899,
+        0.999895,
+        0.999908,
+        0.999904,
+        0.9999,
+        0.999828,
+        0.999902,
+        0.999906,
+        0.999898,
+        0.9999,
+        0.999904,
+        0.999904,
+        0.999899,
+        0.999899,
+        0.999906,
+        0.999903,
+        0.999902,
+        0.999905,
+        0.999893,
+        0.999906,
+        0.999901,
+        0.999897
+      ]
+    },
+    {
+      "service": "ci-build-platform",
+      "domain": "DevOps",
+      "tier": 1,
+      "owner": "Developer Platform",
+      "slo_availability": 0.995,
+      "availability": 0.998286,
+      "error_budget_consumed": 0.343,
+      "error_budget_remaining": 0.657,
+      "latency_slo_attainment": 0.9944,
+      "status": "HEALTHY",
+      "daily_availability": [
+        0.998479,
+        0.99832,
+        0.998549,
+        0.99851,
+        0.99843,
+        0.998014,
+        0.998844,
+        0.998381,
+        0.998451,
+        0.998407,
+        0.998429,
+        0.998531,
+        0.998723,
+        0.998259,
+        0.998371,
+        0.998496,
+        0.998534,
+        0.998523,
+        0.998626,
+        0.988006,
+        0.998393,
+        0.998418,
+        0.998251,
+        0.998559,
+        0.998533,
+        0.998517,
+        0.99853,
+        0.998652,
+        0.998423,
+        0.998431
+      ]
+    },
+    {
+      "service": "artifact-repository",
+      "domain": "DevOps",
+      "tier": 1,
+      "owner": "Developer Platform",
+      "slo_availability": 0.999,
+      "availability": 0.999696,
+      "error_budget_consumed": 0.304,
+      "error_budget_remaining": 0.696,
+      "latency_slo_attainment": 1.0,
+      "status": "HEALTHY",
+      "daily_availability": [
+        0.999702,
+        0.999707,
+        0.999715,
+        0.999714,
+        0.999712,
+        0.999722,
+        0.999714,
+        0.999659,
+        0.999699,
+        0.999675,
+        0.999694,
+        0.999683,
+        0.999715,
+        0.999694,
+        0.999692,
+        0.999701,
+        0.99968,
+        0.9997,
+        0.999703,
+        0.999668,
+        0.999717,
+        0.999702,
+        0.999677,
+        0.999677,
+        0.999703,
+        0.999691,
+        0.999704,
+        0.999697,
+        0.999691,
+        0.999706
+      ]
+    },
+    {
+      "service": "deploy-pipeline",
+      "domain": "DevOps",
+      "tier": 1,
+      "owner": "Release Engineering",
+      "slo_availability": 0.995,
+      "availability": 0.998467,
+      "error_budget_consumed": 0.307,
+      "error_budget_remaining": 0.693,
+      "latency_slo_attainment": 1.0,
+      "status": "HEALTHY",
+      "daily_availability": [
+        0.998379,
+        0.997921,
+        0.997658,
+        0.998852,
+        0.998333,
+        0.99947,
+        0.998458,
+        0.99907,
+        0.998607,
+        0.998127,
+        0.998343,
+        0.998333,
+        0.997353,
+        0.998943,
+        0.998635,
+        0.998836,
+        0.999318,
+        0.998193,
+        0.999079,
+        0.998972,
+        0.996891,
+        0.998824,
+        0.998351,
+        0.998565,
+        0.997894,
+        0.9988,
+        0.998391,
+        0.999473,
+        0.998126,
+        0.997923
+      ]
+    }
+  ],
+  "alerts": [
+    {
+      "service": "llm-gateway",
+      "kind": "availability",
+      "severity": "PAGE",
+      "day": 6,
+      "hour": 15,
+      "window_h": 1,
+      "threshold": 14.4,
+      "peak_burn": 23.5,
+      "error_rate": 0.017323452912597535,
+      "p95_ms": 2065.6,
+      "slo_p95_ms": 2500
+    },
+    {
+      "service": "agent-orchestrator",
+      "kind": "availability",
+      "severity": "PAGE",
+      "day": 24,
+      "hour": 11,
+      "window_h": 1,
+      "threshold": 14.4,
+      "peak_burn": 16.3,
+      "error_rate": 0.08158675901772061,
+      "p95_ms": 4340.9,
+      "slo_p95_ms": 6000
+    },
+    {
+      "service": "vector-db",
+      "kind": "latency",
+      "severity": "PAGE",
+      "day": 13,
+      "hour": 3,
+      "window_h": 2,
+      "threshold": 120,
+      "peak_burn": 1.4,
+      "p95_ms": 170.0,
+      "slo_p95_ms": 120
+    },
+    {
+      "service": "ci-build-platform",
+      "kind": "availability",
+      "severity": "PAGE",
+      "day": 19,
+      "hour": 12,
+      "window_h": 6,
+      "threshold": 6.0,
+      "peak_burn": 6.5,
+      "error_rate": 0.04192685102586976,
+      "p95_ms": 1129720.1,
+      "slo_p95_ms": 900000
+    },
+    {
+      "service": "ci-build-platform",
+      "kind": "latency",
+      "severity": "PAGE",
+      "day": 19,
+      "hour": 10,
+      "window_h": 2,
+      "threshold": 900000,
+      "peak_burn": 1.1,
+      "p95_ms": 1001541.6,
+      "slo_p95_ms": 900000
+    }
+  ],
+  "dora": {
+    "org": {
+      "deployments": 228,
+      "deploys_per_day": 7.6,
+      "lead_time_h": 19.3,
+      "change_failure_rate": 0.11,
+      "mttr_min": 36.0,
+      "automated_rollback_share": 0.64,
+      "bands": {
+        "deploys_per_day": "Elite",
+        "lead_time_h": "Elite",
+        "change_failure_rate": "Medium",
+        "mttr_min": "Elite"
+      }
+    },
+    "teams": [
+      {
+        "team": "ai-assistant",
+        "deployments": 31,
+        "lead_time_h": 17.8,
+        "change_failure_rate": 0.097
+      },
+      {
+        "team": "cards-ledger",
+        "deployments": 30,
+        "lead_time_h": 18.5,
+        "change_failure_rate": 0.067
+      },
+      {
+        "team": "fraud-scoring",
+        "deployments": 22,
+        "lead_time_h": 21.4,
+        "change_failure_rate": 0.091
+      },
+      {
+        "team": "fx-pricing",
+        "deployments": 31,
+        "lead_time_h": 20.9,
+        "change_failure_rate": 0.129
+      },
+      {
+        "team": "kyc-service",
+        "deployments": 30,
+        "lead_time_h": 24.9,
+        "change_failure_rate": 0.2
+      },
+      {
+        "team": "payments-api",
+        "deployments": 23,
+        "lead_time_h": 19.8,
+        "change_failure_rate": 0.087
+      },
+      {
+        "team": "risk-engine",
+        "deployments": 32,
+        "lead_time_h": 15.2,
+        "change_failure_rate": 0.156
+      },
+      {
+        "team": "treasury-ui",
+        "deployments": 29,
+        "lead_time_h": 17.5,
+        "change_failure_rate": 0.034
+      }
+    ],
+    "daily": [
+      {
+        "day": 0,
+        "deployments": 11,
+        "failed": 3
+      },
+      {
+        "day": 1,
+        "deployments": 8,
+        "failed": 0
+      },
+      {
+        "day": 2,
+        "deployments": 10,
+        "failed": 2
+      },
+      {
+        "day": 3,
+        "deployments": 13,
+        "failed": 2
+      },
+      {
+        "day": 4,
+        "deployments": 11,
+        "failed": 2
+      },
+      {
+        "day": 5,
+        "deployments": 0,
+        "failed": 0
+      },
+      {
+        "day": 6,
+        "deployments": 0,
+        "failed": 0
+      },
+      {
+        "day": 7,
+        "deployments": 7,
+        "failed": 0
+      },
+      {
+        "day": 8,
+        "deployments": 11,
+        "failed": 2
+      },
+      {
+        "day": 9,
+        "deployments": 15,
+        "failed": 1
+      },
+      {
+        "day": 10,
+        "deployments": 8,
+        "failed": 0
+      },
+      {
+        "day": 11,
+        "deployments": 12,
+        "failed": 0
+      },
+      {
+        "day": 12,
+        "deployments": 0,
+        "failed": 0
+      },
+      {
+        "day": 13,
+        "deployments": 0,
+        "failed": 0
+      },
+      {
+        "day": 14,
+        "deployments": 8,
+        "failed": 2
+      },
+      {
+        "day": 15,
+        "deployments": 15,
+        "failed": 1
+      },
+      {
+        "day": 16,
+        "deployments": 13,
+        "failed": 0
+      },
+      {
+        "day": 17,
+        "deployments": 7,
+        "failed": 2
+      },
+      {
+        "day": 18,
+        "deployments": 10,
+        "failed": 3
+      },
+      {
+        "day": 19,
+        "deployments": 0,
+        "failed": 0
+      },
+      {
+        "day": 20,
+        "deployments": 0,
+        "failed": 0
+      },
+      {
+        "day": 21,
+        "deployments": 12,
+        "failed": 1
+      },
+      {
+        "day": 22,
+        "deployments": 9,
+        "failed": 1
+      },
+      {
+        "day": 23,
+        "deployments": 11,
+        "failed": 2
+      },
+      {
+        "day": 24,
+        "deployments": 6,
+        "failed": 0
+      },
+      {
+        "day": 25,
+        "deployments": 9,
+        "failed": 0
+      },
+      {
+        "day": 26,
+        "deployments": 0,
+        "failed": 0
+      },
+      {
+        "day": 27,
+        "deployments": 0,
+        "failed": 0
+      },
+      {
+        "day": 28,
+        "deployments": 6,
+        "failed": 0
+      },
+      {
+        "day": 29,
+        "deployments": 16,
+        "failed": 1
+      }
+    ]
+  },
+  "ai_ops": {
+    "services": [
+      {
+        "service": "agent-orchestrator",
+        "requests": 4415019,
+        "tokens": 14561777081,
+        "cost_usd": 78568.0,
+        "cost_per_1k_requests": 17.8,
+        "groundedness_failure_rate": 0.0222,
+        "guardrail_blocks": 3096
+      },
+      {
+        "service": "llm-gateway",
+        "requests": 32982904,
+        "tokens": 41150024814,
+        "cost_usd": 262217.0,
+        "cost_per_1k_requests": 7.95,
+        "groundedness_failure_rate": 0.0194,
+        "guardrail_blocks": 25951
+      }
+    ],
+    "daily": [
+      {
+        "day": 0,
+        "cost_usd": 12959.0,
+        "tokens_m": 2113.7,
+        "halluc_agent-orchestrator": 0.024,
+        "halluc_llm-gateway": 0.02
+      },
+      {
+        "day": 1,
+        "cost_usd": 12987.0,
+        "tokens_m": 2119.4,
+        "halluc_agent-orchestrator": 0.0253,
+        "halluc_llm-gateway": 0.019
+      },
+      {
+        "day": 2,
+        "cost_usd": 12897.0,
+        "tokens_m": 2102.7,
+        "halluc_agent-orchestrator": 0.025,
+        "halluc_llm-gateway": 0.0192
+      },
+      {
+        "day": 3,
+        "cost_usd": 13051.0,
+        "tokens_m": 2130.4,
+        "halluc_agent-orchestrator": 0.0237,
+        "halluc_llm-gateway": 0.0194
+      },
+      {
+        "day": 4,
+        "cost_usd": 13009.0,
+        "tokens_m": 2116.8,
+        "halluc_agent-orchestrator": 0.0252,
+        "halluc_llm-gateway": 0.0187
+      },
+      {
+        "day": 5,
+        "cost_usd": 5856.0,
+        "tokens_m": 947.6,
+        "halluc_agent-orchestrator": 0.0132,
+        "halluc_llm-gateway": 0.0185
+      },
+      {
+        "day": 6,
+        "cost_usd": 6047.0,
+        "tokens_m": 983.4,
+        "halluc_agent-orchestrator": 0.0145,
+        "halluc_llm-gateway": 0.0192
+      },
+      {
+        "day": 7,
+        "cost_usd": 13152.0,
+        "tokens_m": 2134.5,
+        "halluc_agent-orchestrator": 0.0226,
+        "halluc_llm-gateway": 0.0199
+      },
+      {
+        "day": 8,
+        "cost_usd": 13022.0,
+        "tokens_m": 2120.3,
+        "halluc_agent-orchestrator": 0.0234,
+        "halluc_llm-gateway": 0.0189
+      },
+      {
+        "day": 9,
+        "cost_usd": 13198.0,
+        "tokens_m": 2164.9,
+        "halluc_agent-orchestrator": 0.0233,
+        "halluc_llm-gateway": 0.0187
+      },
+      {
+        "day": 10,
+        "cost_usd": 13226.0,
+        "tokens_m": 2142.0,
+        "halluc_agent-orchestrator": 0.0232,
+        "halluc_llm-gateway": 0.0193
+      },
+      {
+        "day": 11,
+        "cost_usd": 12944.0,
+        "tokens_m": 2102.2,
+        "halluc_agent-orchestrator": 0.0252,
+        "halluc_llm-gateway": 0.0198
+      },
+      {
+        "day": 12,
+        "cost_usd": 5868.0,
+        "tokens_m": 954.5,
+        "halluc_agent-orchestrator": 0.0145,
+        "halluc_llm-gateway": 0.0174
+      },
+      {
+        "day": 13,
+        "cost_usd": 5994.0,
+        "tokens_m": 983.1,
+        "halluc_agent-orchestrator": 0.0143,
+        "halluc_llm-gateway": 0.018
+      },
+      {
+        "day": 14,
+        "cost_usd": 13184.0,
+        "tokens_m": 2130.4,
+        "halluc_agent-orchestrator": 0.0238,
+        "halluc_llm-gateway": 0.019
+      },
+      {
+        "day": 15,
+        "cost_usd": 12996.0,
+        "tokens_m": 2146.1,
+        "halluc_agent-orchestrator": 0.022,
+        "halluc_llm-gateway": 0.0189
+      },
+      {
+        "day": 16,
+        "cost_usd": 19774.0,
+        "tokens_m": 3397.5,
+        "halluc_agent-orchestrator": 0.0222,
+        "halluc_llm-gateway": 0.018
+      },
+      {
+        "day": 17,
+        "cost_usd": 13156.0,
+        "tokens_m": 2142.3,
+        "halluc_agent-orchestrator": 0.0249,
+        "halluc_llm-gateway": 0.019
+      },
+      {
+        "day": 18,
+        "cost_usd": 12973.0,
+        "tokens_m": 2104.3,
+        "halluc_agent-orchestrator": 0.0223,
+        "halluc_llm-gateway": 0.0187
+      },
+      {
+        "day": 19,
+        "cost_usd": 5938.0,
+        "tokens_m": 966.2,
+        "halluc_agent-orchestrator": 0.0171,
+        "halluc_llm-gateway": 0.0189
+      },
+      {
+        "day": 20,
+        "cost_usd": 5869.0,
+        "tokens_m": 953.4,
+        "halluc_agent-orchestrator": 0.0131,
+        "halluc_llm-gateway": 0.0172
+      },
+      {
+        "day": 21,
+        "cost_usd": 13360.0,
+        "tokens_m": 2177.4,
+        "halluc_agent-orchestrator": 0.0229,
+        "halluc_llm-gateway": 0.0192
+      },
+      {
+        "day": 22,
+        "cost_usd": 12848.0,
+        "tokens_m": 2095.7,
+        "halluc_agent-orchestrator": 0.0233,
+        "halluc_llm-gateway": 0.0192
+      },
+      {
+        "day": 23,
+        "cost_usd": 12760.0,
+        "tokens_m": 2078.9,
+        "halluc_agent-orchestrator": 0.0226,
+        "halluc_llm-gateway": 0.0191
+      },
+      {
+        "day": 24,
+        "cost_usd": 13079.0,
+        "tokens_m": 2130.9,
+        "halluc_agent-orchestrator": 0.0222,
+        "halluc_llm-gateway": 0.0177
+      },
+      {
+        "day": 25,
+        "cost_usd": 12951.0,
+        "tokens_m": 2133.1,
+        "halluc_agent-orchestrator": 0.0246,
+        "halluc_llm-gateway": 0.0185
+      },
+      {
+        "day": 26,
+        "cost_usd": 5615.0,
+        "tokens_m": 918.5,
+        "halluc_agent-orchestrator": 0.0172,
+        "halluc_llm-gateway": 0.0175
+      },
+      {
+        "day": 27,
+        "cost_usd": 5826.0,
+        "tokens_m": 955.4,
+        "halluc_agent-orchestrator": 0.0144,
+        "halluc_llm-gateway": 0.0483
+      },
+      {
+        "day": 28,
+        "cost_usd": 13299.0,
+        "tokens_m": 2176.1,
+        "halluc_agent-orchestrator": 0.0208,
+        "halluc_llm-gateway": 0.0191
+      },
+      {
+        "day": 29,
+        "cost_usd": 12947.0,
+        "tokens_m": 2090.2,
+        "halluc_agent-orchestrator": 0.0218,
+        "halluc_llm-gateway": 0.0188
+      }
+    ],
+    "anomalies": [
+      {
+        "type": "groundedness_breach",
+        "service": "llm-gateway",
+        "day": 27,
+        "value": 0.0483,
+        "budget": 0.035
+      },
+      {
+        "type": "cost_anomaly",
+        "service": "agent-orchestrator",
+        "day": 16,
+        "value": 19774.0,
+        "baseline": 13353.0
+      }
+    ],
+    "total_cost_usd": 340785.0,
+    "halluc_budget": 0.035
+  },
+  "triage": [
+    {
+      "incident": "INC-1001",
+      "service": "llm-gateway",
+      "severity": "SEV2",
+      "detected": "Day 6 15:00",
+      "peak_burn_rate": 23.5,
+      "symptom": "HTTP 429 rate limit from upstream model provider",
+      "runbook": "RB-AI-01",
+      "runbook_title": "LLM provider throttling / 429",
+      "steps": [
+        "Confirm provider status page and gateway 429 ratio by model",
+        "Enable exponential backoff with jitter at the gateway",
+        "Fail over tier-2 traffic to secondary model endpoint",
+        "Shed non-critical batch workloads via gateway quota policy"
+      ],
+      "proposed_action": {
+        "name": "failover_secondary_model",
+        "risk": "low",
+        "reversible": true
+      },
+      "decision": "AUTO_EXECUTED",
+      "detected_by": "availability SLO",
+      "ttd_h": 2
+    },
+    {
+      "incident": "INC-1002",
+      "service": "vector-db",
+      "severity": "SEV2",
+      "detected": "Day 13 03:00",
+      "peak_burn_rate": 1.4,
+      "symptom": "p95 latency spike and timeouts on similarity search",
+      "runbook": "RB-AI-02",
+      "runbook_title": "Vector DB latency / index health",
+      "steps": [
+        "Check index build jobs and replica lag",
+        "Route reads to healthy replicas",
+        "Pause in-place rebuild; reschedule to blue/green index swap"
+      ],
+      "proposed_action": {
+        "name": "route_reads_to_replica",
+        "risk": "low",
+        "reversible": true
+      },
+      "decision": "AUTO_EXECUTED",
+      "detected_by": "latency SLO",
+      "ttd_h": 2
+    },
+    {
+      "incident": "INC-1003",
+      "service": "ci-build-platform",
+      "severity": "SEV2",
+      "detected": "Day 19 10:00",
+      "peak_burn_rate": 1.1,
+      "symptom": "Build queue backlog, pods Pending, runner pool exhausted",
+      "runbook": "RB-DEV-01",
+      "runbook_title": "CI runner pool exhaustion",
+      "steps": [
+        "Check OpenShift node pressure and pending pods",
+        "Raise runner autoscaler max replicas within approved quota",
+        "Prioritize release-branch builds; defer nightly jobs"
+      ],
+      "proposed_action": {
+        "name": "scale_runner_pool",
+        "risk": "medium",
+        "reversible": true
+      },
+      "decision": "PENDING_HUMAN_APPROVAL",
+      "detected_by": "latency SLO",
+      "ttd_h": 2
+    },
+    {
+      "incident": "INC-1004",
+      "service": "agent-orchestrator",
+      "severity": "SEV2",
+      "detected": "Day 24 11:00",
+      "peak_burn_rate": 16.3,
+      "symptom": "MCP tool calls failing with TLS handshake error",
+      "runbook": "RB-SEC-01",
+      "runbook_title": "TLS / certificate failures",
+      "steps": [
+        "Identify expired cert via cert inventory",
+        "Rotate cert through PKI pipeline (change ticket)",
+        "Add cert-expiry alert at 30/14/7 days"
+      ],
+      "proposed_action": {
+        "name": "rotate_certificate",
+        "risk": "high",
+        "reversible": false
+      },
+      "decision": "PENDING_HUMAN_APPROVAL",
+      "detected_by": "availability SLO",
+      "ttd_h": 1
+    },
+    {
+      "incident": "INC-1005",
+      "service": "llm-gateway",
+      "severity": "SEV2",
+      "detected": "Day 27 08:00",
+      "peak_burn_rate": 1.4,
+      "symptom": "Groundedness eval failures up 3.5x after model version bump",
+      "runbook": "RB-AI-03",
+      "runbook_title": "Model quality regression (groundedness)",
+      "steps": [
+        "Compare eval scores old vs new model on golden RAG set",
+        "Roll back model alias to previous version",
+        "Open model-risk review; block promotion until eval passes"
+      ],
+      "proposed_action": {
+        "name": "rollback_model_alias",
+        "risk": "medium",
+        "reversible": true
+      },
+      "decision": "PENDING_HUMAN_APPROVAL",
+      "detected_by": "AI-ops groundedness breach",
+      "ttd_h": null
+    },
+    {
+      "incident": "INC-1006",
+      "service": "agent-orchestrator",
+      "severity": "SEV2",
+      "detected": "Day 16 10:00",
+      "peak_burn_rate": 1.5,
+      "symptom": "Token consumption and spend spike from agent recursion loop",
+      "runbook": "RB-AI-04",
+      "runbook_title": "Agent runaway token consumption",
+      "steps": [
+        "Identify sessions with highest token burn via prompt traces",
+        "Apply per-session token budget and max tool-call depth at orchestrator",
+        "Kill runaway sessions; notify owning app team; review FinOps chargeback"
+      ],
+      "proposed_action": {
+        "name": "enforce_session_token_cap",
+        "risk": "low",
+        "reversible": true
+      },
+      "decision": "AUTO_EXECUTED",
+      "detected_by": "AI-ops cost anomaly",
+      "ttd_h": null
+    }
+  ],
+  "detection": {
+    "injected": 6,
+    "detected": 6,
+    "missed": []
+  }
+}
